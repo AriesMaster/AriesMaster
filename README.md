@@ -104,7 +104,6 @@ AI & MCP                   →  Explore AI-enabled application workflows
 <img src="https://github-readme-stats.vercel.app/api?username=AriesMaster&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=111827&text_color=334155&icon_color=3B82F6" height="165" alt="GitHub statistics" />
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AriesMaster&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=111827&text_color=334155" height="165" alt="Most used languages" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AriesMaster&bg_color=FFFFFF&color=334155&line=3B82F6&point=111827&area=true&hide_border=true" width="100%" alt="GitHub contribution activity" />
 
 </div>
 
