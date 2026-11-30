@@ -4,10 +4,11 @@
 
 <br />
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&duration=3200&pause=1100&color=3B82F6&center=true&vCenter=true&width=750&lines=Building+reliable+full-stack+applications;From+requirements+to+APIs+and+responsive+interfaces;Always+learning.+Always+building." alt="Animated developer introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1100&color=888888&center=true&vCenter=true&width=750&lines=Building+reliable+full-stack+applications;Designing+secure+APIs+and+relational+databases;Always+learning.+Always+building." alt="Animated developer introduction" />
 
 <br />
 
+[Portfolio](https://thabo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/thabo-mavundza/) · [GitHub](https://github.com/AriesMaster)
 
 </div>
 
@@ -26,37 +27,20 @@ I bring a strong software engineering foundation in **object-oriented programmin
 
 ## Technical Skills
 
-### Frontend
+<img src="./assets/technology-stack.svg" alt="Frontend, backend, databases and software engineering technology stack" width="100%" />
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
+| Area | Technologies and practices |
+| --- | --- |
+| **Frontend** | Angular, TypeScript, JavaScript, HTML, CSS, SCSS, Angular Material, reactive forms, routing, guards and interceptors |
+| **.NET backend** | C#, ASP.NET Core Web API, Entity Framework Core, LINQ, dependency injection, SignalR, SMTP |
+| **Java backend** | Java, Spring Boot, Spring Security, Spring Data JPA, Hibernate, Maven, Flyway, Actuator |
+| **Database systems** | SQL Server, PostgreSQL, Supabase, relational modelling, schema migrations, HikariCP |
+| **API & security** | REST, OpenAPI, JWT, RBAC, authentication, authorization, CSRF, Postman |
+| **DevOps & deployment** | Git, GitHub, Azure DevOps, GitHub Actions, Docker, WSL 2, Render, Netlify |
+| **Testing** | JUnit, Mockito, MockMvc, Testcontainers, Vitest, Spring Boot Test, unit and integration testing |
+| **Development tools** | Visual Studio, VS Code, IntelliJ IDEA |
 
-Angular Material · Reactive Forms · Routing · Guards · Interceptors · Responsive UI
-
-### Backend & APIs
-
-![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![.NET](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-
-REST APIs · Entity Framework Core · LINQ · Dependency Injection · Role-Based Access Control · SignalR · SMTP
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-
-**Project-based Java experience:** Spring Boot · Spring Data JPA · Hibernate configuration · Maven · Flyway · Actuator · Domain modelling · Problem Details
-
-### Databases & Tools
-
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=flat-square&logo=azuredevops&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
-GitHub · Visual Studio · VS Code · IntelliJ IDEA · Swagger/OpenAPI · EF Core Migrations · HikariCP
-
-**Development environment:** Docker (multi-stage builds and containers) · WSL 2 (Linux container environment) · GitHub Actions · Render · Netlify
-
-### Testing
-
-JUnit · Mockito · MockMvc · Testcontainers · Vitest · Spring Boot Test · API testing with Postman · Unit testing · Integration testing · Business-rule validation
-
-### Programming Languages
-
-C# · TypeScript · JavaScript · Java · Python · C++
+Additional programming experience: Python and C++.
 
 ## Software Engineering Foundations
 
@@ -79,16 +63,19 @@ Full-stack portfolio application using Angular, ASP.NET Core Web API, EF Core an
 
 ### StockFlow — Stock and Purchase Order Management
 
-In StockFlow, a hardware store can maintain suppliers and products, set a price for each supplier’s offer and save a purchase order with several items. I built the Angular workspace and the Java 21 / Spring Boot API. The API checks employee permissions and stores the product name and agreed price on each order line. Approval, receiving and stock tracking are planned. On 27 November 2026, the local builds passed 122 backend and 123 frontend tests.
+Deployed full-stack procurement and inventory management system built with Angular, Java 21, Spring Boot and PostgreSQL. Supports supplier and product management, purchase orders, approval, receiving, inventory tracking and reporting. Includes role-based authorization, protected public demo accounts, Flyway migrations, Docker containerization, automated testing and GitHub Actions CI.
 
-[StockFlow case study](https://thabo.netlify.app/stockflow.html) · [Live preview](https://stockflow-management.netlify.app/) · [Backend health](https://stockflow-backend-5cke.onrender.com/actuator/health)
+Both repositories use `main` as their stable production branch after successful CI, Netlify deployment and backend health checks on 30 November 2026. The live application is available for a recruiter walkthrough.
 
-[Frontend](https://github.com/AriesMaster/StockPurchaseOrderFrontend/tree/feature/auth-ui) · [Backend](https://github.com/AriesMaster/StockPurchaseOrderBackend/tree/feature/auth-persistence) · [System design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/feature/auth-persistence/docs/system-design.md) · [Database design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/feature/auth-persistence/docs/database-design.md) · [Technical specification](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/feature/auth-persistence/docs/technical-specification.md)
+[StockFlow case study](https://thabo.netlify.app/stockflow.html) · [Live demo](https://stockflow-management.netlify.app/) · [Backend health](https://stockflow-backend-5cke.onrender.com/actuator/health)
+
+[Frontend](https://github.com/AriesMaster/StockPurchaseOrderFrontend/tree/main) · [Backend](https://github.com/AriesMaster/StockPurchaseOrderBackend/tree/main) · [System design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/system-design.md) · [Database design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/database-design.md) · [Technical specification](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/technical-specification.md)
 
 ## Currently Learning & Building
 
 ```text
-Java & Spring Boot         →  Build a second backend technology stack
+C# & algorithms           →  Foundational C# certification and coding practice
+Java & Spring Boot         →  Deepen backend engineering skills
 Automated testing          →  Strengthen unit and integration testing skills
 Docker & containerization  →  Package full-stack applications
 CI/CD pipelines            →  Automate builds, tests, and deployments
@@ -101,8 +88,8 @@ AI & MCP                   →  Explore AI-enabled application workflows
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=AriesMaster&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=111827&text_color=334155&icon_color=3B82F6" height="165" alt="GitHub statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AriesMaster&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=111827&text_color=334155" height="165" alt="Most used languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=AriesMaster&show_icons=true&hide_border=true&bg_color=141414&title_color=FAFAFA&text_color=D4D4D4&icon_color=A3A3A3" height="165" alt="GitHub statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AriesMaster&layout=compact&hide_border=true&bg_color=141414&title_color=FAFAFA&text_color=D4D4D4" height="165" alt="Most used languages" />
 
 
 </div>
