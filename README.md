@@ -74,7 +74,7 @@ Both repositories use `main` as their stable production branch after successful 
 ## Currently Learning & Building
 
 ```text
-C# & algorithms           →  Foundational C# certification and coding practice
+C# & algorithms           →  Coding practice
 Java & Spring Boot         →  Deepen backend engineering skills
 Automated testing          →  Strengthen unit and integration testing skills
 Docker & containerization  →  Package full-stack applications
