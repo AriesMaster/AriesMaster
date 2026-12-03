@@ -94,3 +94,9 @@ AI & MCP                   →  Explore AI-enabled application workflows
 
 </div>
 
+
+## Engineering release — 3 December 2026
+
+Both applications are live after four reviewed squash merges and four passing post-merge CI pipelines. StockFlow: paginated receipt-query optimization, regression tests and Angular directory refactoring. BrightSmile: appointment service extraction, 37 passing backend tests, security hardening, database indexing, health checks and frontend cleanup. BrightSmile's three public demo roles passed browser login and read-only dashboard checks. StockFlow public checks passed; post-release authenticated verification remains pending after a browser timeout. Production mutation and negative role-access testing remain outstanding.
+
+[StockFlow release evidence](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/production-release-2026-12-03.md) · [BrightSmile release evidence](https://github.com/AriesMaster/BrightSmileDentalBackEnd/blob/master/docs/production-release-2026-12-03.md)
