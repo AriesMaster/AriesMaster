@@ -12,7 +12,7 @@
 
 </div>
 
-## About Me
+## ![About Me](./assets/pixel-heading-1.svg)
 
 I'm a **Junior Full-Stack Software Developer** with **professional software development experience** and a **BSc in Information Technology**, majoring in Software Development.
 
@@ -25,7 +25,7 @@ I bring a strong software engineering foundation in **object-oriented programmin
 - **I'm exploring:** CI/CD, Azure deployment, software architecture, and AI integration.
 - **I'm open to:** Junior full-stack, backend, and software developer opportunities.
 
-## Technical Skills
+## ![Technical Skills](./assets/pixel-heading-2.svg)
 
 <img src="./assets/technology-stack.svg" alt="Frontend, backend, databases and software engineering technology stack" width="100%" />
 
@@ -42,7 +42,7 @@ I bring a strong software engineering foundation in **object-oriented programmin
 
 Additional programming experience: Python and C++.
 
-## Software Engineering Foundations
+## ![Software Engineering Foundations](./assets/pixel-heading-3.svg)
 
 | Area | Knowledge |
 | --- | --- |
@@ -53,15 +53,15 @@ Additional programming experience: Python and C++.
 | **Computing fundamentals** | Operating Systems, Computer Networks, Discrete Mathematics |
 | **Data & decision making** | Data Analytics, Statistics, Decision Support Systems |
 
-## Featured Projects
+## ![Featured Projects](./assets/pixel-heading-4.svg)
 
-### BrightSmileDental — Dental Appointment Management
+### ![BrightSmileDental — Dental Appointment Management](./assets/pixel-heading-5.svg)
 
 Full-stack portfolio application using Angular, ASP.NET Core Web API, EF Core and Supabase PostgreSQL. Includes role-based workflows for administrators, dentists and patients.
 
 [Live application](https://brightsmiledentalfrontend.netlify.app) · [Frontend](https://github.com/AriesMaster/BrightSmileDentalFrontEnd) · [Backend and documentation](https://github.com/AriesMaster/BrightSmileDentalBackEnd)
 
-### StockFlow — Stock and Purchase Order Management
+### ![StockFlow — Stock and Purchase Order Management](./assets/pixel-heading-6.svg)
 
 Deployed full-stack procurement and inventory management system built with Angular, Java 21, Spring Boot and PostgreSQL. Supports supplier and product management, purchase orders, approval, receiving, inventory tracking and reporting. Includes role-based authorization, protected public demo accounts, Flyway migrations, Docker containerization, automated testing and GitHub Actions CI.
 
@@ -71,7 +71,7 @@ Both repositories use `main` as their stable production branch after successful 
 
 [Frontend](https://github.com/AriesMaster/StockPurchaseOrderFrontend/tree/main) · [Backend](https://github.com/AriesMaster/StockPurchaseOrderBackend/tree/main) · [System design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/system-design.md) · [Database design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/database-design.md) · [Technical specification](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/technical-specification.md)
 
-## Currently Learning & Building
+## ![Currently Learning & Building](./assets/pixel-heading-7.svg)
 
 ```text
 C# & algorithms           →  Coding practice
@@ -84,7 +84,7 @@ Software architecture      →  Improve design and maintainability
 AI & MCP                   →  Explore AI-enabled application workflows
 ```
 
-## GitHub Activity
+## ![GitHub Activity](./assets/pixel-heading-8.svg)
 
 <div align="center">
 
@@ -95,7 +95,7 @@ AI & MCP                   →  Explore AI-enabled application workflows
 </div>
 
 
-## Engineering release — 3 December 2026
+## ![Engineering release — 3 December 2026](./assets/pixel-heading-9.svg)
 
 Both applications are live after four reviewed squash merges and four passing post-merge CI pipelines. StockFlow: paginated receipt-query optimization, regression tests and Angular directory refactoring. BrightSmile: appointment service extraction, 37 passing backend tests, security hardening, database indexing, health checks and frontend cleanup. BrightSmile's three public demo roles passed browser login and read-only dashboard checks. StockFlow public checks passed; post-release authenticated verification remains pending after a browser timeout. Production mutation and negative role-access testing remain outstanding.
 
