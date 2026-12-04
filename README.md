@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Thabo Mavundza — Junior Full-Stack Software Developer" width="100%" />
+<img src="./assets/developer-workspace.svg" alt="Thabo Mavundza — Junior Full-Stack Software Developer, pixel-art engineering workspace" width="100%" />
 
 <br />
 
