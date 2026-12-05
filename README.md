@@ -71,19 +71,6 @@ Both repositories use `main` as their stable production branch after successful 
 
 [Frontend](https://github.com/AriesMaster/StockPurchaseOrderFrontend/tree/main) · [Backend](https://github.com/AriesMaster/StockPurchaseOrderBackend/tree/main) · [System design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/system-design.md) · [Database design](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/database-design.md) · [Technical specification](https://github.com/AriesMaster/StockPurchaseOrderBackend/blob/main/docs/technical-specification.md)
 
-## Currently Learning & Building
-
-```text
-C# & algorithms           →  Coding practice
-Java & Spring Boot         →  Deepen backend engineering skills
-Automated testing          →  Strengthen unit and integration testing skills
-Docker & containerization  →  Package full-stack applications
-CI/CD pipelines            →  Automate builds, tests, and deployments
-Microsoft Azure            →  Develop cloud deployment experience
-Software architecture      →  Improve design and maintainability
-AI & MCP                   →  Explore AI-enabled application workflows
-```
-
 ## GitHub Activity
 
 <div align="center">
