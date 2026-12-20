@@ -8,7 +8,7 @@
 
 <br />
 
-[Portfolio](https://thabo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/thabo-mavundza/) · [GitHub](https://github.com/AriesMaster)
+[Portfolio](https://thabo.netlify.app) · [LinkedIn](https://www.linkedin.com/in/thabo-mavundza/) 
 
 </div>
 
